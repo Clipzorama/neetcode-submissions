@@ -10,6 +10,12 @@
     "difficulty": "Medium",
     "source": "existing-organization"
   },
+  "append-characters-to-string-to-make-subsequence": {
+    "category": "Two-Pointers",
+    "difficulty": "Medium",
+    "source": "neetcode-page-structured-data",
+    "title": "Append Characters to String to Make Subsequence"
+  },
   "assign-cookies": {
     "category": "Two-Pointers",
     "difficulty": "Easy",

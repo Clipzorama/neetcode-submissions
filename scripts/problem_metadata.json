@@ -521,6 +521,12 @@
     "source": "neetcode-official-catalog",
     "title": "Removing Stars From a String"
   },
+  "repeated-dna-sequences": {
+    "category": "Arrays-and-Hashing",
+    "difficulty": "Medium",
+    "source": "neetcode-official-catalog",
+    "title": "Repeated DNA Sequences"
+  },
   "replace-elements-with-greatest-element-on-right-side": {
     "category": "Arrays-and-Hashing",
     "difficulty": "Easy",

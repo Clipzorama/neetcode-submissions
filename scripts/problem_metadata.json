@@ -406,6 +406,12 @@
     "source": "neetcode-page-structured-data",
     "title": "Minimum Recolors to Get K Consecutive Black Blocks"
   },
+  "minimum-remove-to-make-valid-parentheses": {
+    "category": "Stack",
+    "difficulty": "Medium",
+    "source": "neetcode-page-structured-data",
+    "title": "Minimum Remove to make Valid Parentheses"
+  },
   "minimum-size-subarray-sum": {
     "category": "Sliding-Window",
     "difficulty": "Medium",

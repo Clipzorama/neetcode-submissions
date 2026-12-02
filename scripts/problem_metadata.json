@@ -154,6 +154,12 @@
     "source": "neetcode-official-catalog",
     "title": "Find All Anagrams in a String"
   },
+  "find-all-numbers-disappeared-in-an-array": {
+    "category": "Arrays-and-Hashing",
+    "difficulty": "Easy",
+    "source": "neetcode-official-catalog",
+    "title": "Find All Numbers Disappeared in An Array"
+  },
   "find-common-characters": {
     "category": "Arrays-and-Hashing",
     "difficulty": "Easy",

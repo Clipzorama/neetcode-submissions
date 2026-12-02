@@ -232,6 +232,12 @@
     "source": "neetcode-page-structured-data",
     "title": "Height Checker"
   },
+  "implement-queue-using-stacks": {
+    "category": "Stack",
+    "difficulty": "Easy",
+    "source": "neetcode-page-structured-data",
+    "title": "Implement Queue using Stacks"
+  },
   "implement-stack-using-queues": {
     "category": "Stack",
     "difficulty": "Easy",

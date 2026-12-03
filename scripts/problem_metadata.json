@@ -634,6 +634,12 @@
     "source": "neetcode-page-structured-data",
     "title": "String Matching in an Array"
   },
+  "subarray-sum-equals-k": {
+    "category": "Arrays-and-Hashing",
+    "difficulty": "Medium",
+    "source": "neetcode-official-catalog",
+    "title": "Subarray Sum Equals K"
+  },
   "three-integer-sum": {
     "category": "Two-Pointers",
     "difficulty": "Medium",

@@ -120,6 +120,12 @@
     "difficulty": "Easy",
     "source": "existing-organization"
   },
+  "design-hashset": {
+    "category": "Arrays-and-Hashing",
+    "difficulty": "Easy",
+    "source": "neetcode-official-catalog",
+    "title": "Design HashSet"
+  },
   "destination-city": {
     "category": "Arrays-and-Hashing",
     "difficulty": "Easy",

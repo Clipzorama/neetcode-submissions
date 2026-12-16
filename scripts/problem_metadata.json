@@ -50,6 +50,12 @@
     "source": "neetcode-catalog-title-match",
     "title": "Best Time to Buy And Sell Stock"
   },
+  "buy-two-chocolates": {
+    "category": "Greedy",
+    "difficulty": "Easy",
+    "source": "neetcode-page-structured-data",
+    "title": "Buy Two Chocolates"
+  },
   "can-place-flowers": {
     "category": "Arrays-and-Hashing",
     "difficulty": "Easy",

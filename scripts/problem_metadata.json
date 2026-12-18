@@ -307,6 +307,12 @@
     "source": "neetcode-page-structured-data",
     "title": "Largest 3-Same-Digit Number in String"
   },
+  "largest-number": {
+    "category": "Arrays-and-Hashing",
+    "difficulty": "Medium",
+    "source": "neetcode-official-catalog",
+    "title": "Largest Number"
+  },
   "largest-substring-between-two-equal-characters": {
     "category": "Greedy",
     "difficulty": "Easy",

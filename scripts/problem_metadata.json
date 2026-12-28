@@ -418,6 +418,12 @@
     "source": "neetcode-official-catalog",
     "title": "Maximum Points You Can Obtain From Cards"
   },
+  "maximum-product-of-three-numbers": {
+    "category": "Math-and-Geometry",
+    "difficulty": "Easy",
+    "source": "neetcode-page-structured-data",
+    "title": "Maximum Product of Three Numbers"
+  },
   "maximum-score-after-splitting-a-string": {
     "category": "Arrays-and-Hashing",
     "difficulty": "Easy",

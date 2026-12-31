@@ -569,6 +569,12 @@
     "difficulty": "Easy",
     "source": "existing-organization"
   },
+  "remove-outermost-parentheses": {
+    "category": "Stack",
+    "difficulty": "Easy",
+    "source": "neetcode-page-structured-data",
+    "title": "Remove Outermost Parentheses"
+  },
   "removing-stars-from-a-string": {
     "category": "Stack",
     "difficulty": "Medium",

@@ -126,6 +126,12 @@
     "difficulty": "Easy",
     "source": "existing-organization"
   },
+  "design-hashmap": {
+    "category": "Arrays-and-Hashing",
+    "difficulty": "Easy",
+    "source": "neetcode-official-catalog",
+    "title": "Design HashMap"
+  },
   "design-hashset": {
     "category": "Arrays-and-Hashing",
     "difficulty": "Easy",
